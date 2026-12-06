@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VisionStock — Creative Content</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         BACKGROUND EFFECTS
+    ====================================================== -->
+
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header id="mainHeader">
+
+        <a href="#" class="logo">
+            VISION<span>STOCK</span>
+        </a>
+
+
+        <nav class="desktop-nav">
+
+            <a href="#gallery" data-type="Photos">
+                Photos
+            </a>
+
+            <a href="#gallery" data-type="Videos">
+                Videos
+            </a>
+
+            <a href="#gallery" data-type="Illustrations">
+                Illustrations
+            </a>
+
+            <a href="#gallery" data-type="Vectors">
+                Vectors
+            </a>
+
+            <a href="#pricing">
+                Pricing
+            </a>
+
+        </nav>
+
+
+        <div class="header-buttons">
+
+            <button
+                class="signin-button"
+                id="signInButton"
+            >
+                Sign in
+            </button>
+
+            <button
+                class="join-button"
+                id="joinButton"
+            >
+                Join
+            </button>
+
+        </div>
+
+
+        <!-- MOBILE MENU BUTTON -->
+
+        <button
+            class="menu-button"
+            id="menuButton"
+            aria-label="Open menu"
+        >
+            ☰
+        </button>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         MOBILE NAVIGATION
+    ====================================================== -->
+
+    <div
+        class="mobile-menu"
+        id="mobileMenu"
+    >
+
+        <button
+            class="mobile-close"
+            id="mobileClose"
+        >
+            ×
+        </button>
+
+
+        <a href="#gallery">
+            Photos
+        </a>
+
+        <a href="#gallery">
+            Videos
+        </a>
+
+        <a href="#gallery">
+            Illustrations
+        </a>
+
+        <a href="#gallery">
+            Vectors
+        </a>
+
+        <a href="#pricing">
+            Pricing
+        </a>
+
+
+        <div class="mobile-auth">
+
+            <button id="mobileSignIn">
+                Sign in
+            </button>
+
+            <button id="mobileJoin">
+                Join VisionStock
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
+
+    <section class="hero">
+
+
+        <video
+            class="hero-video"
+            autoplay
+            muted
+            loop
+            playsinline
+        >
+
+            <source
+                src="assets/hero.mp4"
+                type="video/mp4"
+            >
+
+        </video>
+
+
+        <div class="hero-overlay"></div>
+
+
+        <div class="hero-content">
+
+
+            <div class="hero-badge">
+                <span></span>
+                PREMIUM CREATIVE LIBRARY
+            </div>
+
+
+            <p class="small-title">
+                CREATIVE CONTENT FOR EVERY IDEA
+            </p>
+
+
+            <!-- =================================================
+                 DYNAMIC HERO HEADING
+            ================================================== -->
+
+            <h1 class="dynamic-heading">
+
+                Bring your ideas
+
+                <br>
+
+                <span
+                    class="dynamic-word-container"
+                    id="heroDynamicWord"
+                    aria-live="polite"
+                >
+                    <span class="dynamic-word active dynamic-green">
+                        to life.
+                    </span>
+                </span>
+
+            </h1>
+
+
+            <p class="hero-text">
+                Discover inspiring photos, videos and creative
+                content for your next project.
+            </p>
+
+
+
+            <!-- SEARCH -->
+
+            <div class="search-box">
+
+
+                <select
+                    class="search-filter"
+                    id="searchFilter"
+                >
+
+                    <option>
+                        All content
+                    </option>
+
+                    <option>
+                        Photos
+                    </option>
+
+                    <option>
+                        Videos
+                    </option>
+
+                    <option>
+                        Illustrations
+                    </option>
+
+                    <option>
+                        Vectors
+                    </option>
+
+                </select>
+
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search photos, videos, nature..."
+                    autocomplete="off"
+                >
+
+
+                <button
+                    class="search-button"
+                    id="searchButton"
+                >
+                    🔍
+                </button>
+
+            </div>
+
+
+            <div class="search-hint">
+                Press <kbd>Ctrl</kbd> + <kbd>K</kbd> to search
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         GALLERY
+    ====================================================== -->
+
+    <section
+        class="gallery-section"
+        id="gallery"
+    >
+
+
+        <div class="section-heading">
+
+            <div>
+
+                <p class="section-label">
+                    EXPLORE OUR LIBRARY
+                </p>
+
+
+                <!-- =================================================
+                     DYNAMIC LIBRARY HEADING
+                ================================================== -->
+
+                <h2 class="dynamic-heading library-heading">
+
+                    Everything you need
+
+                    <br>
+
+                    <span
+                        class="dynamic-word-container"
+                        id="libraryDynamicWord"
+                        aria-live="polite"
+                    >
+                        <span class="dynamic-word active dynamic-green">
+                            to create.
+                        </span>
+                    </span>
+
+                </h2>
+
+            </div>
+
+
+            <div class="gallery-controls">
+
+                <button
+                    class="gallery-filter active"
+                    data-filter="All content"
+                >
+                    All
+                </button>
+
+                <button
+                    class="gallery-filter"
+                    data-filter="Photos"
+                >
+                    Photos
+                </button>
+
+                <button
+                    class="gallery-filter"
+                    data-filter="Videos"
+                >
+                    Videos
+                </button>
+
+                <button
+                    class="gallery-filter"
+                    data-filter="Illustrations"
+                >
+                    Illustrations
+                </button>
+
+                <button
+                    class="gallery-filter"
+                    data-filter="Vectors"
+                >
+                    Vectors
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- DYNAMIC GALLERY -->
+
+        <div
+            class="gallery-grid"
+            id="galleryGrid"
+        ></div>
+
+
+    </section>
+
+
+
+    <!-- =====================================================
+         WHY VISIONSTOCK
+    ====================================================== -->
+
+    <section class="features">
+
+
+        <div class="feature-intro">
+
+            <p>
+                WHY VISIONSTOCK?
+            </p>
+
+            <h2>
+                Quality content.
+                <br>
+                <span>Simple experience.</span>
+            </h2>
+
+            <p>
+                Everything you need to discover,
+                organize and use creative content.
+            </p>
+
+        </div>
+
+
+        <div class="feature-list">
+
+
+            <div class="feature">
+
+                <span>
+                    01
+                </span>
+
+                <div>
+
+                    <h3>
+                        Premium content
+                    </h3>
+
+                    <p>
+                        Explore carefully selected creative
+                        assets for your projects.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="feature">
+
+                <span>
+                    02
+                </span>
+
+                <div>
+
+                    <h3>
+                        Smart discovery
+                    </h3>
+
+                    <p>
+                        Search and filter content quickly
+                        to find what you need.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="feature">
+
+                <span>
+                    03
+                </span>
+
+                <div>
+
+                    <h3>
+                        Simple experience
+                    </h3>
+
+                    <p>
+                        A clean interface designed around
+                        your creative workflow.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         CATEGORIES
+    ====================================================== -->
+
+    <section class="categories">
+
+
+        <p class="section-label">
+            BROWSE CATEGORIES
+        </p>
+
+
+        <h2>
+            Find what you need.
+        </h2>
+
+
+        <div class="category-list">
+
+            <button data-category="Nature">
+                Nature
+                <span>→</span>
+            </button>
+
+            <button data-category="Business">
+                Business
+                <span>→</span>
+            </button>
+
+            <button data-category="Technology">
+                Technology
+                <span>→</span>
+            </button>
+
+            <button data-category="Travel">
+                Travel
+                <span>→</span>
+            </button>
+
+            <button data-category="Education">
+                Education
+                <span>→</span>
+            </button>
+
+            <button data-category="Sports">
+                Sports
+                <span>→</span>
+            </button>
+
+            <button data-category="Food">
+                Food
+                <span>→</span>
+            </button>
+
+            <button data-category="Fashion">
+                Fashion
+                <span>→</span>
+            </button>
+
+            <button data-category="Architecture">
+                Architecture
+                <span>→</span>
+            </button>
+
+            <button data-category="Lifestyle">
+                Lifestyle
+                <span>→</span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         FAVORITES
+    ====================================================== -->
+
+    <section class="favorites-section">
+
+        <div class="section-heading">
+
+            <div>
+
+                <p class="section-label">
+                    YOUR COLLECTION
+                </p>
+
+                <h2>
+                    Saved
+                    <span>favorites.</span>
+                </h2>
+
+            </div>
+
+        </div>
+
+
+        <div
+            class="favorites-grid"
+            id="favoritesGrid"
+        >
+
+            <div class="empty-favorites">
+
+                <div class="empty-icon">
+                    ♡
+                </div>
+
+                <h3>
+                    No favorites yet
+                </h3>
+
+                <p>
+                    Tap the heart on any content to save it here.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         PRICING
+    ====================================================== -->
+
+    <section
+        class="pricing"
+        id="pricing"
+    >
+
+
+        <div class="pricing-heading">
+
+            <p class="section-label">
+                SIMPLE PRICING
+            </p>
+
+            <h2>
+                Choose your
+                <span>creative plan.</span>
+            </h2>
+
+            <p>
+                Start free and upgrade when you need more.
+            </p>
+
+        </div>
+
+
+        <div class="pricing-grid">
+
+
+            <!-- FREE -->
+
+            <div class="price-card">
+
+                <div class="price-top">
+
+                    <span class="plan-name">
+                        FREE
+                    </span>
+
+                    <h3>
+                        ₦0
+                        <small>/ month</small>
+                    </h3>
+
+                    <p>
+                        For exploring VisionStock.
+                    </p>
+
+                </div>
+
+
+                <ul>
+
+                    <li>✓ Browse creative content</li>
+                    <li>✓ Basic search</li>
+                    <li>✓ Save favorites</li>
+                    <li>✓ Preview content</li>
+
+                </ul>
+
+
+                <button
+                    class="price-button"
+                    data-plan="Free"
+                >
+                    Get started
+                </button>
+
+            </div>
+
+
+
+            <!-- PRO -->
+
+            <div class="price-card featured-plan">
+
+                <div class="popular">
+                    MOST POPULAR
+                </div>
+
+
+                <div class="price-top">
+
+                    <span class="plan-name">
+                        PRO
+                    </span>
+
+                    <h3>
+                        ₦5,000
+                        <small>/ month</small>
+                    </h3>
+
+                    <p>
+                        For serious creators.
+                    </p>
+
+                </div>
+
+
+                <ul>
+
+                    <li>✓ Everything in Free</li>
+                    <li>✓ Premium content</li>
+                    <li>✓ Unlimited downloads</li>
+                    <li>✓ Advanced discovery</li>
+                    <li>✓ Commercial projects</li>
+
+                </ul>
+
+
+                <button
+                    class="price-button primary"
+                    data-plan="Pro"
+                >
+                    Choose Pro
+                </button>
+
+            </div>
+
+
+
+            <!-- PREMIUM -->
+
+            <div class="price-card">
+
+                <div class="price-top">
+
+                    <span class="plan-name">
+                        PREMIUM
+                    </span>
+
+                    <h3>
+                        ₦12,000
+                        <small>/ month</small>
+                    </h3>
+
+                    <p>
+                        For professional teams.
+                    </p>
+
+                </div>
+
+
+                <ul>
+
+                    <li>✓ Everything in Pro</li>
+                    <li>✓ Team access</li>
+                    <li>✓ Priority support</li>
+                    <li>✓ Extended licensing</li>
+                    <li>✓ Premium collections</li>
+
+                </ul>
+
+
+                <button
+                    class="price-button"
+                    data-plan="Premium"
+                >
+                    Choose Premium
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer>
+
+
+        <div class="footer-main">
+
+
+            <div>
+
+                <div class="footer-logo">
+                    VISIONSTOCK
+                </div>
+
+                <p>
+                    Creative content for every idea.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>
+                    Explore
+                </h4>
+
+                <a href="#gallery">
+                    Photos
+                </a>
+
+                <a href="#gallery">
+                    Videos
+                </a>
+
+                <a href="#gallery">
+                    Illustrations
+                </a>
+
+                <a href="#pricing">
+                    Pricing
+                </a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>
+                    Company
+                </h4>
+
+                <a href="#">
+                    About
+                </a>
+
+                <a href="#">
+                    Contact
+                </a>
+
+                <a href="#">
+                    Privacy
+                </a>
+
+                <a href="#">
+                    Terms
+                </a>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 VisionStock. All rights reserved.
+            </p>
+
+            <p>
+                Built with HTML, CSS & JavaScript.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =====================================================
+         CONTENT PREVIEW MODAL
+    ====================================================== -->
+
+    <div
+        class="modal"
+        id="previewModal"
+    >
+
+        <div class="modal-backdrop"></div>
+
+
+        <div class="preview-window">
+
+            <button
+                class="modal-close"
+                id="modalClose"
+            >
+                ×
+            </button>
+
+
+            <div
+                class="preview-media"
+                id="previewMedia"
+            ></div>
+
+
+            <div class="preview-info">
+
+                <div>
+
+                    <span
+                        class="preview-type"
+                        id="previewType"
+                    >
+                    </span>
+
+                    <h2 id="previewTitle">
+                    </h2>
+
+                    <p id="previewDescription">
+                    </p>
+
+                </div>
+
+
+                <div class="preview-actions">
+
+                    <button
+                        class="favorite-preview"
+                        id="previewFavorite"
+                    >
+                        ♡
+                    </button>
+
+                    <button
+                        class="download-button"
+                        id="previewDownload"
+                    >
+                        ↓ Download
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         AUTH MODAL
+    ====================================================== -->
+
+    <div
+        class="modal"
+        id="authModal"
+    >
+
+        <div class="modal-backdrop"></div>
+
+
+        <div class="auth-window">
+
+            <button
+                class="modal-close"
+                id="authClose"
+            >
+                ×
+            </button>
+
+
+            <div class="auth-brand">
+                VISIONSTOCK
+            </div>
+
+
+            <h2 id="authTitle">
+                Welcome back
+            </h2>
+
+
+            <p id="authSubtitle">
+                Sign in to continue creating.
+            </p>
+
+
+            <form id="authForm">
+
+
+                <label>
+                    Email
+                </label>
+
+                <input
+                    type="email"
+                    id="authEmail"
+                    placeholder="you@example.com"
+                    required
+                >
+
+
+                <label>
+                    Password
+                </label>
+
+                <input
+                    type="password"
+                    id="authPassword"
+                    placeholder="••••••••"
+                    required
+                >
+
+
+                <button
+                    type="submit"
+                    class="auth-submit"
+                >
+                    Continue
+                </button>
+
+            </form>
+
+
+            <p class="auth-switch">
+
+                <span id="authSwitchText">
+                    Don't have an account?
+                </span>
+
+                <button id="authSwitch">
+                    Join VisionStock
+                </button>
+
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         NOTIFICATION
+    ====================================================== -->
+
+    <div
+        class="notification"
+        id="notification"
+    >
+
+        <span class="notification-icon">
+            ✓
+        </span>
+
+        <span id="notificationText">
+        </span>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
